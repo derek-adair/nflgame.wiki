@@ -5,7 +5,7 @@
 * [Sending text message alerts using Google Voice](https://github.com/BurntSushi/nflgame/wiki/Sending-text-message-alerts-using-Google-Voice)
 * [nflgame API documentation](http://pdoc.burntsushi.net/nflgame)
 * [nflgame stat types](https://github.com/BurntSushi/nflgame/wiki/Stat-types)
-* [Get help](https://github.com/BurntSushi/nflgame/issues)
+* [Get help](https://github.com/derek-adair/nflgame/issues)
 * [Cookbook with Various Examples](https://github.com/BurntSushi/nflgame/wiki/Cookbook)
 * [Graphing Stats using matplotlib](https://github.com/BurntSushi/nflgame/wiki/Cookbook#basic-graphing-using-matplotlib)
 * [How do people use nflgame?](https://github.com/BurntSushi/nflgame/wiki/How-do-people-use-nflgame%3F)
