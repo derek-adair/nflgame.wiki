@@ -19,13 +19,13 @@ I won't make you hunt down the answer. Here's five lines of code that lists the
 top ten rushers in weeks 10-14 of the 2009 season:
 
 ```python
->>> import nflgame
->>> games = nflgame.games(2010, week=[10, 11, 12, 13, 14])
->>> players = nflgame.combine(games)
->>> for p in players.rushing().sort("rushing_yds").limit(10):
-...     print p, p.rushing_yds
-...     
-... 
+import nflgame
+games = nflgame.games(2010, week=[10, 11, 12, 13, 14])
+players = nflgame.combine(games)
+for p in players.rushing().sort("rushing_yds").limit(10):
+     print p, p.rushing_yds
+
+...
 M.Jones-Drew 632
 M.Turner 480
 A.Foster 466
