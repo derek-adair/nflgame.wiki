@@ -1,35 +1,35 @@
 # Table of Contents
-[Create a CSV file with all games in the 2015 Regular season](https://github.com/BurntSushi/nflgame/wiki/Cookbook/#create-a-csv-file-with-all-games-in-the-2015-regular-season)  
+[Create a CSV file with all games in the 2015 Regular season](https://github.com/derek-adair/nflgame/wiki/Cookbook/#create-a-csv-file-with-all-games-in-the-2015-regular-season)  
 
-[Create a CSV file with all player names and demographics](https://github.com/BurntSushi/nflgame/wiki/Cookbook/#create-a-csv-file-with-all-player-names-and-demographics)
+[Create a CSV file with all player names and demographics](https://github.com/derek-adair/nflgame/wiki/Cookbook/#create-a-csv-file-with-all-player-names-and-demographics)
 
-[List all QBs that played against Buffalo](https://github.com/BurntSushi/nflgame/wiki/Cookbook/#list-all-qbs-that-played-against-buffalo)
+[List all QBs that played against Buffalo](https://github.com/derek-adair/nflgame/wiki/Cookbook/#list-all-qbs-that-played-against-buffalo)
 
-[List the top 50 targeted Receivers during 2013 in weeks 1 thru 6](https://github.com/BurntSushi/nflgame/wiki/Cookbook/#list-the-top-50-targeted-receivers-during-2013-in-weeks-1-thru-6)
+[List the top 50 targeted Receivers during 2013 in weeks 1 thru 6](https://github.com/derek-adair/nflgame/wiki/Cookbook/#list-the-top-50-targeted-receivers-during-2013-in-weeks-1-thru-6)
 
-[Calculate Third Down Conversion Rate for Week 1 games in 2013](https://github.com/BurntSushi/nflgame/wiki/Cookbook/#calculate-third-down-conversion-rate-for-week-1-games-in-2013)
+[Calculate Third Down Conversion Rate for Week 1 games in 2013](https://github.com/derek-adair/nflgame/wiki/Cookbook/#calculate-third-down-conversion-rate-for-week-1-games-in-2013)
 
-[Calculate Number of Sacks for a Team](https://github.com/BurntSushi/nflgame/wiki/Cookbook/#calculate-number-of-sacks-for-a-team)
+[Calculate Number of Sacks for a Team](https://github.com/derek-adair/nflgame/wiki/Cookbook/#calculate-number-of-sacks-for-a-team)
 
-[Calculate Sack Yardage for a Team](https://github.com/BurntSushi/nflgame/wiki/Cookbook/#calculate-sack-yardage-for-a-team)
+[Calculate Sack Yardage for a Team](https://github.com/derek-adair/nflgame/wiki/Cookbook/#calculate-sack-yardage-for-a-team)
 
-[Print Winners and Losers per Week](https://github.com/BurntSushi/nflgame/wiki/Cookbook/#print-winners-and-losers-per-week)
+[Print Winners and Losers per Week](https://github.com/derek-adair/nflgame/wiki/Cookbook/#print-winners-and-losers-per-week)
 
-[Various Filtering of Drives in a Single Game (Patriots @ Bills)](https://github.com/BurntSushi/nflgame/wiki/Cookbook/#various-filtering-of-drives-in-a-single-game-patriots--bills)
+[Various Filtering of Drives in a Single Game (Patriots @ Bills)](https://github.com/derek-adair/nflgame/wiki/Cookbook/#various-filtering-of-drives-in-a-single-game-patriots--bills)
 
-[Basic Graphing using matplotlib](https://github.com/BurntSushi/nflgame/wiki/Cookbook/#basic-graphing-using-matplotlib)
+[Basic Graphing using matplotlib](https://github.com/derek-adair/nflgame/wiki/Cookbook/#basic-graphing-using-matplotlib)
 
-[Print out a Team's Average Points For and Points Against in the 2013 Regular Season](https://github.com/BurntSushi/nflgame/wiki/Cookbook#print-out-the-average-points-for-and-points-against-for-a-team-in-the-2013-regular-season)
+[Print out a Team's Average Points For and Points Against in the 2013 Regular Season](https://github.com/derek-adair/nflgame/wiki/Cookbook#print-out-the-average-points-for-and-points-against-for-a-team-in-the-2013-regular-season)
 
-[Filtering Drives on Possession Time](https://github.com/BurntSushi/nflgame/wiki/Cookbook#filtering-drives-on-possession-time)
+[Filtering Drives on Possession Time](https://github.com/derek-adair/nflgame/wiki/Cookbook#filtering-drives-on-possession-time)
 
-[Filtering Drives on Field Position](https://github.com/BurntSushi/nflgame/wiki/Cookbook#filtering-drives-on-field-position)
+[Filtering Drives on Field Position](https://github.com/derek-adair/nflgame/wiki/Cookbook#filtering-drives-on-field-position)
 
-[Filtering Drives on Game Clock](https://github.com/BurntSushi/nflgame/wiki/Cookbook#filtering-drives-on-game-clock)
+[Filtering Drives on Game Clock](https://github.com/derek-adair/nflgame/wiki/Cookbook#filtering-drives-on-game-clock)
 
-[Find an individual player statistic on a game-by-game or a group of games](https://github.com/BurntSushi/nflgame/wiki/Cookbook#find-an-individual-player-statistic-on-a-game-by-game-or-a-group-of-games)
+[Find an individual player statistic on a game-by-game or a group of games](https://github.com/derek-adair/nflgame/wiki/Cookbook#find-an-individual-player-statistic-on-a-game-by-game-or-a-group-of-games)
 
-[Calculate the Fantasy score of all players for a week](https://github.com/BurntSushi/nflgame/wiki/Cookbook#calculate-the-fantasy-score-of-all-players-for-a-week)
+[Calculate the Fantasy score of all players for a week](https://github.com/derek-adair/nflgame/wiki/Cookbook#calculate-the-fantasy-score-of-all-players-for-a-week)
 
 # Create a CSV file with all games in the 2015 Regular season
 
@@ -119,7 +119,7 @@ for p in players.sort('receiving_tar').limit(50):
 
 # Calculate Third Down Conversion Rate for Week 1 games in 2013
 
-This is spawned from Issue 36 - https://github.com/BurntSushi/nflgame/issues/36 for more details
+This is spawned from Issue 36 - https://github.com/derek-adair/nflgame/issues/36 for more details
 
 ```
 import nflgame
@@ -144,7 +144,7 @@ for game in games:
 
 # Calculate Number of Sacks for a Team
 
-This is spawned from Issue 48 - https://github.com/BurntSushi/nflgame/issues/48
+This is spawned from Issue 48 - https://github.com/derek-adair/nflgame/issues/48
 
 ```
 import nflgame
@@ -178,7 +178,7 @@ print get_total_sacks_earned(2013, [1,2,3,4,5,6,7], "BAL") #Get all sacks by Bal
 
 # Calculate Sack Yardage for a Team
 
-This is spawned from Issue 48 - https://github.com/BurntSushi/nflgame/issues/48
+This is spawned from Issue 48 - https://github.com/derek-adair/nflgame/issues/48
 
 ```
 import nflgame
@@ -199,7 +199,7 @@ print get_total_sack_yardage(2013, [1,2,3,4,5,6,7], "BAL")  #Get all sack yardag
 
 # Print Winners and Losers per Week
 
-This is spawned from Issue 28 - https://github.com/BurntSushi/nflgame/issues/28
+This is spawned from Issue 28 - https://github.com/derek-adair/nflgame/issues/28
 
 ```
 import nflgame

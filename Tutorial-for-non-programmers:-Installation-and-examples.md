@@ -123,7 +123,7 @@ year's week 17 game when the Patriots smacked the Bills:
 
 ```python
 >>> game = nflgame.one(2011, 17, "NE", "BUF")
->>> print game.players
+>>> print (game.players)
 [B.Hoyer, T.Brady, B.Green-Ellis, A.Hernandez, J.Edelman, S.Ridley, D.Woodhead, R.Gronkowski, W.Welker, S.Gostkowski, Z.Mesko, M.Slater, K.Arrington, M.Anderson, J.Mayo, A.Molden, N.Jones, P.
 Chung, B.Deaderick, D.Fletcher, D.McCourty, V.Wilfork, N.Koutouvides, R.Ninkovich, K.Love, L.Polite, B.Spikes, S.Moore, R.Fitzpatrick, C.Spiller, G.Wilson, T.Choice, R.Martin, N.Roosevelt, D.
 Nelson, S.Chandler, D.Hagan, K.Brock, St.Johnson, C.Brown, B.Coutu, B.Moorman, J.Rogers, L.McKelvin, D.Florence, J.Byrd, N.Barnett, L.Dotson, Sp.Johnson, M.Dareus, K.Heard, C.Kelsay, A.Carrin
@@ -147,22 +147,22 @@ in the game? We can search our list of players using methods that filter the
 data. Assuming the `game` variable still holds that week 17 NE vs. BUF game:
 
 ```python
->>> print game.players.passing()
+>>> print (game.players.passing())
 [B.Hoyer, T.Brady, R.Fitzpatrick]
 ```
 
 We can do the same thing for rushing, receiving, defense or kicking:
 
 ```python
->>> print game.players.rushing()
+>>> print (game.players.rushing())
 [B.Hoyer, B.Green-Ellis, A.Hernandez, J.Edelman, S.Ridley, D.Woodhead, R.Fitzpatrick, C.Spiller, G.Wilson, T.Choice]
->>> print game.players.receiving()
+>>> print (game.players.receiving())
 [B.Green-Ellis, A.Hernandez, D.Woodhead, R.Gronkowski, W.Welker, C.Spiller, T.Choice, R.Martin, N.Roosevelt, D.Nelson, S.Chandler, D.Hagan, K.Brock, St.Johnson]
->>> print game.players.defense()
+>>> print (game.players.defense())
 [J.Edelman, K.Arrington, M.Anderson, J.Mayo, A.Molden, N.Jones, P.Chung, B.Deaderick, D.Fletcher, D.McCourty, V.Wilfork, N.Koutouvides, R.Ninkovich, K.Love, L.Polite, B.Spikes, S.Moore, G.Wil
 son, J.Rogers, D.Florence, J.Byrd, N.Barnett, L.Dotson, Sp.Johnson, M.Dareus, K.Heard, C.Kelsay, A.Carrington, K.Morrison, A.Davis, K.Moore, B.Scott, K.Sheppard, A.Moats, A.Williams, D.Edward
 s]
->>> print game.players.kicking()
+>>> print (game.players.kicking())
 [S.Gostkowski, B.Coutu]
 ```
 
@@ -174,7 +174,7 @@ completions, attempts and yards:
 
 ```python
 >>> for p in game.players.passing():
-...     print p, p.passing_cmp, p.passing_att, p.passing_yds
+...     print (p, p.passing_cmp, p.passing_att, p.passing_yds)
 ...     
 ... 
 B.Hoyer 1 1 22
@@ -196,7 +196,7 @@ those players even more? Perhaps we're only interested in players on the
 defense that have two interceptions:
 
 ```python
->>> print game.players.defense().filter(defense_int=2)
+>>> print (game.players.defense().filter(defense_int=2))
 [S.Moore]
 ```
 
@@ -207,7 +207,7 @@ list whose property `defense_int` is equivalent to 2."
 We can also use filter to look at only the home team players:
 
 ```python
->>> print game.players.filter(home=True)
+>>> print (game.players.filter(home=True))
 [B.Hoyer, T.Brady, B.Green-Ellis, A.Hernandez, J.Edelman, S.Ridley, D.Woodhead, R.Gronkowski, W.Welker, S.Gostkowski, Z.Mesko, M.Slater, K.Arrington, M.Anderson, J.Mayo, A.Molden, N.Jones, P.
 Chung, B.Deaderick, D.Fletcher, D.McCourty, V.Wilfork, N.Koutouvides, R.Ninkovich, K.Love, L.Polite, B.Spikes, S.Moore]
 ```
@@ -220,14 +220,14 @@ particular stat should be filtered or not. For example, here we look at every
 player in the game with *at least* one interception:
 
 ```python
->>> print game.players.defense().filter(defense_int=lambda x: x >= 1)
+>>> print (game.players.defense().filter(defense_int=lambda x: x >= 1))
 [A.Molden, D.McCourty, S.Moore, N.Barnett]
 ```
 
 And finally, filter attributes can be combined:
 
 ```python
->>> print game.players.defense().filter(home=True, defense_int=lambda x: x >= 1)
+>>> print (game.players.defense().filter(home=True, defense_int=lambda x: x >= 1))
 [A.Molden, D.McCourty, S.Moore]
 ```
 
@@ -244,7 +244,7 @@ yards:
 
 ```python
 >>> for p in game.players.rushing().sort("rushing_yds"):
->>> ...     print p, p.rushing_att, p.rushing_yds
+>>> ...     print (p, p.rushing_att, p.rushing_yds)
 >>> ...     
 >>> ... 
 S.Ridley 15 81
@@ -263,7 +263,7 @@ Or we could sort rushers by attempts:
 
 ```python
 >>> for p in game.players.rushing().sort("rushing_att"):
->>> ...     print p, p.rushing_att, p.rushing_yds
+>>> ...     print (p, p.rushing_att, p.rushing_yds)
 >>> ...     
 >>> ... 
 S.Ridley 15 81
@@ -285,7 +285,7 @@ provides a way to look up statistics by player name:
 
 ```python
 >>> tom_brady = game.players.name("T.Brady")
->>> print tom_brady, "\n", tom_brady.formatted_stats()
+>>> print (tom_brady, "\n", tom_brady.formatted_stats())
 T.Brady 
 passing_twoptm: 0, passing_twopta: 0, passing_att: 35, passing_ints: 1, passing_tds: 3, passing_yds: 338, passing_cmp: 23, fumbles_lost: 0, fumbles_trcv: 1, fumbles_rcv: 1, fumbles_tot: 1, fu
 mbles_yds: 0
@@ -312,7 +312,7 @@ pay-dirt. For example, we can look at every player who scored in this game:
 
 ```python
 >>> for p in game.players.touchdowns():
->>> ...     print p, p.tds
+>>> ...     print ( p, p.tds)
 >>> ...     
 >>> ... 
 T.Brady 3
@@ -335,11 +335,11 @@ interesting to see. Such things include the current game time, the score, the
 quarter, scoring plays, etc. Here are a couple examples:
 
 ```python
->>> print g.winner
+>>> print (g.winner)
 NE
->>> print g.game_over()
+>>> print (g.game_over())
 True
->>> print g.score_home, g.score_away
+>>> print (g.score_home, g.score_away)
 49 21
 ```
 
@@ -348,7 +348,7 @@ startling:
 
 ```python
 >>> for score_play in g.scores:
-...     print score_play
+...     print (score_play)
 ...     
 ... 
 BUF - Q1 - TD - T.Choice 4 yd. run (B.Coutu kick is good) Drive: 8 plays, 80 yards in 3:42
@@ -415,7 +415,7 @@ need to apply what we've already learned from previous examples:
 
 ```python
 >>> for p in players.rushing().sort("rushing_yds").limit(10):
-...     print p, p.rushing_att, p.rushing_yds, p.rushing_tds
+...     print (p, p.rushing_att, p.rushing_yds, p.rushing_tds)
 ...     
 ... 
 F.Gore 16 207 2
@@ -468,7 +468,7 @@ Or perhaps how many touchdowns Brady threw at home in 2010?
 >>> nehome = nflgame.games(2010, home="NE")
 >>> players = nflgame.combine(nehome)
 >>> brady = players.name("T.Brady")
->>> print brady, brady.passing_tds
+>>> print (brady, brady.passing_tds)
 T.Brady 16
 ```
 
@@ -478,7 +478,7 @@ And for away games in 2010?
 >>> neaway = nflgame.games(2010, away="NE")
 >>> players = nflgame.combine(neaway)
 >>> brady = players.name("T.Brady")
->>> print brady, brady.passing_tds
+>>> print (brady, brady.passing_tds)
 T.Brady 15
 ```
 
@@ -492,7 +492,7 @@ games!)
 >>> season2009 = nflgame.games(2009)
 >>> players = nflgame.combine(season2009)
 >>> for p in players.receiving().sort("receiving_yds").limit(15):
-...     print p, p.receiving_yds, p.receiving_rec, p.receiving_tds
+...     print (p, p.receiving_yds, p.receiving_rec, p.receiving_tds)
 ...     
 ... 
 A.Johnson 1504 95 9
@@ -529,7 +529,7 @@ limitless. (Perhaps a well built and open source piece of fantasy football
 software?)
 
 If you think your Python-fu is up to snuff, check out
-[nflgame's API](http://pdoc.burntsushi.net/nflgame), which offers a complete 
+[nflgame's API](http://nflgame.derekadair.com/nflgame), which offers a complete 
 look at what nflgame has to offer.
 
 Have fun!

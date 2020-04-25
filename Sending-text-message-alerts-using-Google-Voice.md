@@ -27,7 +27,7 @@ Voice, `nflgame.alert` also provides a way of sending SMS messages using
 an SMTP server such as your GMail account&mdash;but you'll need to know the
 cell phone carrier of the recipient. There is more explanation and
 examples in [nflgame.alert's API 
-documentation](http://burntsushi.net/doc/nflgame/nflgame.alert-module.html).)
+documentation](http://nflgame.derekadair.com/doc/nflgame/nflgame.alert-module.html).)
 
 # The `nflgame.alert` module
 
@@ -61,7 +61,7 @@ text messages periodically updating the friend who couldn't watch the game.
 
 Now we can do that automatically with the `nflgame.live` and `nflgame.alert` 
 modules. (**Note:** Please see the wiki page on the 
-[nflgame.live](https://github.com/BurntSushi/nflgame/wiki/Getting-live-statistics-at-regular-intervals) 
+[nflgame.live](https://github.com/derek-adair/nflgame/wiki/Getting-live-statistics-at-regular-intervals) 
 for help on using it. Notably, it requires that 
 [pytz](http://pypi.python.org/pypi/pytz/) is installed.)
 
