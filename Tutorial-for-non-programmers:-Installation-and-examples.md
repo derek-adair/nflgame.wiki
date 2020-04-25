@@ -23,7 +23,7 @@ import nflgame
 games = nflgame.games(2010, week=[10, 11, 12, 13, 14])
 players = nflgame.combine(games)
 for p in players.rushing().sort("rushing_yds").limit(10):
-     print p, p.rushing_yds
+     print (p, p.rushing_yds)
 
 ...
 M.Jones-Drew 632
@@ -46,12 +46,12 @@ answers&mdash;on your own computer&mdash;to equally arbitrary questions!
 This tutorial is particularly targeted at people with little or no programming 
 experience. Those with programming experience should feel encouraged to skip 
 ahead and skim the examples for how to use nflgame's API. (However, you may 
-find [nflgame's API documentation](http://pdoc.burntsushi.net/nflgame) to be 
+find [nflgame's API documentation](http://nflgame.derekadair.com) to be 
 more appropriately condensed.)
 
 If you're a Mac user and need help installing Python and nflgame, please see
 the [Mac Installation 
-Tutorial](https://github.com/BurntSushi/nflgame/wiki/Mac-Installation-Tutorial).
+Tutorial](https://github.com/derek-adair/nflgame/wiki/Mac-Installation-Tutorial).
 Once you've installed nflgame, please come back here and skip to the
 **Using IDLE and nflgame to get NFL statistics** section.
 
@@ -60,55 +60,29 @@ Once you've installed nflgame, please come back here and skip to the
 nflgame is written in Python, which is a popular programming language. Python 
 can run on many platforms, including Windows, Linux and Mac. In order for you 
 to be able to use nflgame, you'll first have to install Python. Python can be 
-downloaded at [python.org](http://python.org/download/). If you're using 
-Windows, you'll want to download either the "Python 2.7.3 Windows Installer" or 
-"Python 2.7.3 Windows X86-64 Installer" file. If you know you have a 64 bit 
-system, choose the second. Otherwise, there is no harm in using the first.
+downloaded at [python.org](http://python.org/download/).
 
-(**Note:** It is possible that Python is already installed on your system for 
-other programs. If it is, please make sure it is at least version 2.7 and 
-**not** 3.x.x. If it isn't, just proceed with these instructions as 
-normal&mdash;installing a different version shouldn't interfere with existing 
-installations.)
+## Python 3 Only
+This project no longer supports python 2.
 
-(**Note for Mac/Linux users:** You very likely already have Python on your 
-system. Please make sure that Python 2.7.x is installed, and if it isn't, use 
-your distribution's package manager to install it. Once that's done, you should 
-be able to install nflgame by simply running `sudo pip-2.7 install nflgame`. 
-You can now skip ahead to the next section.)
-
-After it has downloaded, run the installer and hit next through the install 
-screens. After that's done, there should be a new entry in your start menu 
-called something like "Python2.7". Remember that, because we're going to use a 
-program in that Python2.7 folder in a bit. Python is now installed on your 
-system.
+## Use a virtualenv (OPTIONAL)
+it will make your life easier to isolate your project(s) from your system python installation.  This will also ensure that you are using python3.
+```
+# create the environment
+python3 -m venv ~/path/to/virtual_environment
+# activate the environment
+source ~/path/to/virtual_environment
+```
 
 The easiest way to install and maintain nflgame is with
 [PIP](https://en.wikipedia.org/wiki/Pip_(package_manager)).  If you are not familiar 
-with this package manager, reference the [install instructions](https://github.com/BurntSushi/nfldb/wiki/Python-&-pip-Windows-installation#pip-install) from the nfldb wiki.
-
-Now all you have to do is install nflgame. If PIP is installed properly, this 
-is as simple as `pip install git+https://github.com/BurntSushi/nflgame.git` from a command prompt.
-
-(**64-bit woes:** Some users have been reporting that this error occurs when 
-installing nflgame with 64-bit versions of Python in Windows: "No Python 
-installation found in the registry." I am unsure of what's causing 
-that&mdash;assuming they have a 64-bit CPU&mdash;but uninstalling the 64-bit 
-Python and installing the "Python 2.7.3 Windows Installer" seems to fix it.
-Alternatively, another user has suggested to install Python with the
-"Only available to me" option checked instead of "available to all Windows
-users.")
+with this package manager, reference the [install instructions](https://github.com/derek-adair/nfldb/wiki/Python-&-pip-Windows-installation#pip-install) from the nfldb wiki.
 
 Once that's complete, everything should be installed and ready to go. Open your 
-start menu, find the Python2.7 folder, click it, and then click on the "IDLE" 
+start menu, find the Python3.5 folder -  `which python3` in linux, click it, and then click on the "IDLE" 
 program.
 
-# Using IDLE and nflgame to get NFL statistics
-
-(**Note for Mac/Linux users:** Instead of using IDLE, simply open a terminal 
-and type `python2.7`, or if that doesn't work, `python2`&mdash;and then hit 
-enter.)
-
+# WINDOWS: Using IDLE and nflgame to get NFL statistics
 If you're following along, you should have the IDLE program open. IDLE is an 
 *interpreter* which allows you to run Python code on the fly. You can do a 
 little experimenting and try some basic math:
@@ -143,7 +117,7 @@ If no errors are reported, then nflgame has been successfully imported and is
 ready to be used. (If there is an error&mdash;usually called an 
 **ImportError**&mdash;then it means nflgame has not been installed or had a 
 problem while trying to install. Whatever the case, [please ask for 
-help](https://github.com/BurntSushi/nflgame/issues) and provide ***as many 
+help](https://github.com/derek-adair/nflgame/issues) and provide ***as many 
 details as you can***.) To get our feet wet, let's check out who played in last 
 year's week 17 game when the Patriots smacked the Bills:
 
@@ -463,7 +437,7 @@ weeks of the 2011 season?
 >>> games1_5 = nflgame.games(2011, week=[1, 2, 3, 4, 5])
 >>> players = nflgame.combine(games1_5)
 >>> for p in players.passing().sort("passing_tds").limit(20):
-...     print p, p.passing_tds
+...     print (p, p.passing_tds)
 ...     
 ... 
 T.Brady 13
