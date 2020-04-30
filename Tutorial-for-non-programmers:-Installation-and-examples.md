@@ -529,7 +529,7 @@ limitless. (Perhaps a well built and open source piece of fantasy football
 software?)
 
 If you think your Python-fu is up to snuff, check out
-[nflgame's API](http://nflgame.derekadair.com/nflgame), which offers a complete 
+[nflgame's API](http://nflgame.derekadair.com), which offers a complete 
 look at what nflgame has to offer.
 
 Have fun!
